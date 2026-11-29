@@ -60,3 +60,7 @@ The public documentation records methods, evidence, and hashes. Proprietary or d
 ## Licensing
 
 Original code and analysis utilities use Apache-2.0. Original documentation uses CC BY 4.0. The included firmware image is governed by LICENSES/FIRMWARE-NOTICE.md and is not relicensed by Apache-2.0 or CC BY 4.0.
+
+## Final repaired firmware
+
+The final physically validated web-login repair is S2180-web-channel-fallback-v2-20261101.bin. Its SHA-256 is 25F921A4F29E46D20AF3661DBA515027F58DC7F4374E39319CD744ABDA92FCD1. Verify the hash before programming. This image changes the original AMI REST channel/privilege fallback path and should be used only on authorized, isolated test hardware.

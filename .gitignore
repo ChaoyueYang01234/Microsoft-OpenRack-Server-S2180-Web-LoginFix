@@ -12,3 +12,5 @@ session.*
 *.pem
 
 !S2180BMC.bin
+
+!S2180-web-channel-fallback-v2-20261101.bin
