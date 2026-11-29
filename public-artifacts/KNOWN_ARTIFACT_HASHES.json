@@ -1,0 +1,17 @@
+﻿[
+    {
+        "file":  "S2180BMC.bin",
+        "size":  33554432,
+        "sha256":  "E0195880467871C5D1D332DA1AABF2134F47EB56D0F11D7D8175FC4BA19BE52F"
+    },
+    {
+        "file":  "S2180-web-channel-fallback-v2-20261101.bin",
+        "size":  33554432,
+        "sha256":  "25F921A4F29E46D20AF3661DBA515027F58DC7F4374E39319CD744ABDA92FCD1"
+    },
+    {
+        "file":  "megarac-kvm-linux-x86_64",
+        "size":  34990904,
+        "sha256":  "F9DC39C676B20123624F9F1179926C02079554D06DD8685FA44F9DF349504F34"
+    }
+]

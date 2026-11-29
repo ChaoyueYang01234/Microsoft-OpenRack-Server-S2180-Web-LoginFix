@@ -1,0 +1,14 @@
+Backup/
+private-artifacts/
+*.bin
+*.jffs2
+*.rdb
+*.gz
+session.*
+*cookie*
+*headers
+*token*
+*.key
+*.pem
+
+!S2180BMC.bin
